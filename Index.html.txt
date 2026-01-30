@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sibongile, Be My Valentine ❤️</title>
+
+  <style>
+    body {
+      background: linear-gradient(#ffb6c1, #ffc0cb);
+      font-family: 'Arial', sans-serif;
+      text-align: center;
+      padding-top: 60px;
+      color: #800020;
+      overflow: hidden;
+    }
+
+    h1 {
+      font-size: 42px;
+    }
+
+    h2 {
+      font-size: 28px;
+      margin-top: 30px;
+    }
+
+    p {
+      font-size: 20px;
+      margin: 20px;
+    }
+
+    .countdown {
+      font-size: 22px;
+      font-weight: bold;
+      margin: 25px;
+      color: #b0003a;
+    }
+
+    button {
+      font-size: 22px;
+      padding: 12px 25px;
+      margin: 15px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      background-color: #ff4d6d;
+      color: white;
+      position: relative;
+    }
+
+    #noBtn {
+      background-color: #999;
+      position: absolute;
+    }
+
+    button:hover {
+      background-color: #e63950;
+    }
+
+    footer {
+      margin-top: 80px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Hi Sibongile Molefe ❤️</h1>
+
+  <p>
+    From the moment you came into my life,  
+    everything became brighter, warmer, and better.
+  </p>
+
+  <p>
+    I made this just for you because you deserve effort,  
+    love, and a little bit of magic ✨
+  </p>
+
+  <div class="countdown" id="countdown"></div>
+
+  <h2>Will you be my Valentine? 💌</h2>
+
+  <button onclick="yesClicked()">YES 💕</button>
+  <button id="noBtn">NO 🙄</button>
+
+  <footer>
+    <p>Made with love just for you 💘</p>
+  </footer>
+
+  <script>
+    /* YES BUTTON */
+    function yesClicked() {
+      document.body.innerHTML = `
+        <h1>YAYYYY!!! 🎉❤️</h1>
+        <p>I can't wait to spend Valentine's Day with you, Sibongile 😘</p>
+        <p>You just made me the happiest person alive �
